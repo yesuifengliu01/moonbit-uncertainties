@@ -50,5 +50,5 @@ MoonBit Uncertainties 是面向计量科学、实验物理与数值工程的纯 
 
 - **模块名**：`yesuifengliu/uncertainties@0.1.0`
 - **仓库地址**：https://github.com/yesuifengliu01/moonbit-uncertainties
-- **Mooncakes.io 页面**：https://mooncakes.io/docs/yesuifengliu/uncertainties
-- **提交记录与发布状态**：`main` 分支采用清晰分阶段提交（无空提交或单次 dump，覆盖脚手架合规、核心引擎、`umath` 特殊函数、解析与 PDG 格式化、`unumpy`/审计/SVG/表达式求值、`cmd`/JS/CLI、CI 与独立消费者门禁、文档与申报书勘误、`.gitattributes` 与命名空间绑定），本地全套 16 项门禁校验与 `moon package --list` 归档验收已 100% 通过。
+- **Mooncakes.io 页面**：https://mooncakes.io/docs/yesuifengliu/uncertainties （已正式发布 `yesuifengliu/uncertainties@0.1.0`，`build_status: success`，支持 `moon add yesuifengliu/uncertainties`）
+- **提交记录与 CI 状态**：`main` 分支采用清晰分阶段原子提交（共 15 个提交，覆盖合规脚手架与 OSI `LICENSE`、核心仿射引擎、`umath` 特殊函数、解析与 PDG 格式化、`unumpy`/审计/SVG/表达式求值、`cmd`/JS/CLI/独立消费者、门禁与 Oracle、文档与 `moonc 1.0.0-rc3 --deny-warn` 适配）；GitHub Actions CI（`.github/workflows/ci.yml`，Run `51784424718`）全部 16 个步骤全绿通过（含 `moonc >= 1.0.0-rc1`、格式化与 `.mbti`、三后端 32/32 测试与 Release 构建、打包与 9 项对抗变异拒绝、28 项 CLI 契约、独立外部消费者、Python+NumPy+SciPy 及真实上游 `lmfit/uncertainties` 直接对照验证）。
