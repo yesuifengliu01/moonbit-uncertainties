@@ -1,0 +1,355 @@
+// Generated file, DON'T EDIT IT
+package "yesuifengliu/uncertainties"
+
+import {
+  "moonbitlang/core/debug",
+  "moonbitlang/core/json",
+}
+
+// Values
+pub fn acos(UFloat) -> Result[UFloat, UncertaintyError]
+
+pub fn acosh(UFloat) -> Result[UFloat, UncertaintyError]
+
+pub fn apply_nary(Array[UFloat], Double, Array[Double]) -> Result[UFloat, UncertaintyError]
+
+pub fn arithmetic_mean(Array[UFloat]) -> Result[UFloat, UncertaintyError]
+
+pub fn asin(UFloat) -> Result[UFloat, UncertaintyError]
+
+pub fn asinh(UFloat) -> UFloat
+
+pub fn atan(UFloat) -> UFloat
+
+pub fn atan2(UFloat, UFloat) -> Result[UFloat, UncertaintyError]
+
+pub fn atanh(UFloat) -> Result[UFloat, UncertaintyError]
+
+pub fn audit_uncertainties(Array[UFloat]) -> UncertaintyAuditCertificate
+
+pub fn audit_with_oracle(Array[UFloat], UFloat, (Array[Double]) -> Double, grad_tol? : Double, std_tol? : Double) -> UncertaintyAuditCertificate
+
+pub fn build_error_budget(String, UFloat) -> ErrorBudget
+
+pub fn checked_div(UFloat, UFloat) -> Result[UFloat, UncertaintyError]
+
+pub fn compare_ufloats(Array[(String, UFloat)], Array[(String, UFloat)], Double, Double) -> Result[UncertaintyDiffReport, UncertaintyError]
+
+pub fn constant(Double) -> UFloat
+
+pub fn correlated_values(Array[Double], Array[Array[Double]], tags? : Array[String?]) -> Result[Array[UFloat], UncertaintyError]
+
+pub fn correlated_values_norm(Array[(Double, Double)], Array[Array[Double]], tags? : Array[String?]) -> Result[Array[UFloat], UncertaintyError]
+
+pub fn correlation_matrix(Array[UFloat]) -> Result[Array[Array[Double]], UncertaintyError]
+
+pub fn cos(UFloat) -> UFloat
+
+pub fn cosh(UFloat) -> UFloat
+
+pub fn covariance(UFloat, UFloat) -> Double
+
+pub fn covariance_matrix(Array[UFloat]) -> Array[Array[Double]]
+
+pub fn degrees(UFloat) -> UFloat
+
+pub fn digamma_f64(Double) -> Result[Double, UncertaintyError]
+
+pub fn erf(UFloat) -> UFloat
+
+pub fn erf_f64(Double) -> Double
+
+pub fn erfc(UFloat) -> UFloat
+
+pub fn erfc_f64(Double) -> Double
+
+pub fn eval_expression(String, Map[String, UFloat]) -> Result[UFloat, UncertaintyError]
+
+pub fn eval_problem_json(String) -> Result[ProblemEvalResult, UncertaintyError]
+
+pub fn exp(UFloat) -> UFloat
+
+pub fn expm1(UFloat) -> UFloat
+
+pub fn fabs(UFloat) -> UFloat
+
+pub fn format_latex(UFloat, sig_digits? : Int32, scientific? : Bool) -> String
+
+pub fn format_pm(UFloat, sig_digits? : Int32, scientific? : Bool) -> String
+
+pub fn format_pm_unicode(UFloat, sig_digits? : Int32, scientific? : Bool) -> String
+
+pub fn format_short(UFloat, sig_digits? : Int32, scientific? : Bool) -> String
+
+pub fn format_ufloat(UFloat, FormatStyle, sig_digits? : Int32, scientific? : Bool) -> String
+
+pub fn gamma(UFloat) -> Result[UFloat, UncertaintyError]
+
+pub fn gamma_f64(Double) -> Result[Double, UncertaintyError]
+
+pub fn gls_weighted_mean(Array[UFloat]) -> Result[UFloat, UncertaintyError]
+
+pub fn hypot(UFloat, UFloat) -> Result[UFloat, UncertaintyError]
+
+pub fn hypot_n(Array[UFloat]) -> Result[UFloat, UncertaintyError]
+
+pub fn lgamma(UFloat) -> Result[UFloat, UncertaintyError]
+
+pub fn lgamma_f64(Double) -> Result[Double, UncertaintyError]
+
+pub fn linear_fit(Array[Double], Array[UFloat]) -> Result[LinearFitResult, UncertaintyError]
+
+pub fn log(UFloat) -> Result[UFloat, UncertaintyError]
+
+pub fn log10(UFloat) -> Result[UFloat, UncertaintyError]
+
+pub fn log1p(UFloat) -> Result[UFloat, UncertaintyError]
+
+pub fn log2(UFloat) -> Result[UFloat, UncertaintyError]
+
+pub fn log_base(UFloat, UFloat) -> Result[UFloat, UncertaintyError]
+
+pub fn nominal_value(UFloat) -> Double
+
+pub fn nominal_values(Array[UFloat]) -> Array[Double]
+
+pub fn pdg_precision(Double) -> (Int32, Double)
+
+pub fn pow(UFloat, UFloat) -> Result[UFloat, UncertaintyError]
+
+pub fn pow_const(UFloat, Double) -> Result[UFloat, UncertaintyError]
+
+pub fn predict_linear(LinearFitResult, UFloat) -> UFloat
+
+pub fn radians(UFloat) -> UFloat
+
+pub fn render_correlation_matrix_svg(String, Array[String], Array[UFloat], cell_size? : Int32) -> Result[String, UncertaintyError]
+
+pub fn render_error_budget_svg(String, UFloat, width? : Int32, height? : Int32) -> String
+
+pub fn sin(UFloat) -> UFloat
+
+pub fn sinh(UFloat) -> UFloat
+
+pub fn sqrt(UFloat) -> Result[UFloat, UncertaintyError]
+
+pub fn std_dev(UFloat) -> Double
+
+pub fn std_devs(Array[UFloat]) -> Array[Double]
+
+pub fn tan(UFloat) -> Result[UFloat, UncertaintyError]
+
+pub fn tanh(UFloat) -> UFloat
+
+pub fn udet2(Array[Array[UFloat]]) -> Result[UFloat, UncertaintyError]
+
+pub fn udet3(Array[Array[UFloat]]) -> Result[UFloat, UncertaintyError]
+
+pub fn ufloat(Double, Double, tag? : String) -> Result[UFloat, UncertaintyError]
+
+pub fn ufloat_fromstr(String, tag? : String, implicit_last_digit? : Bool) -> Result[UFloat, UncertaintyError]
+
+pub fn ufloat_with_id(Int32, Double, Double, tag? : String) -> Result[UFloat, UncertaintyError]
+
+pub fn umat_mul(Array[Array[UFloat]], Array[Array[UFloat]]) -> Result[Array[Array[UFloat]], UncertaintyError]
+
+pub fn umat_vec_mul(Array[Array[UFloat]], Array[UFloat]) -> Result[Array[UFloat], UncertaintyError]
+
+pub fn usum(Array[UFloat]) -> UFloat
+
+pub fn uvec_add(Array[UFloat], Array[UFloat]) -> Result[Array[UFloat], UncertaintyError]
+
+pub fn uvec_dot(Array[UFloat], Array[UFloat]) -> Result[UFloat, UncertaintyError]
+
+pub fn uvec_norm(Array[UFloat]) -> Result[UFloat, UncertaintyError]
+
+pub fn uvec_scale(UFloat, Array[UFloat]) -> Array[UFloat]
+
+pub fn uvec_sub(Array[UFloat], Array[UFloat]) -> Result[Array[UFloat], UncertaintyError]
+
+pub fn weighted_mean(Array[UFloat]) -> Result[UFloat, UncertaintyError]
+
+pub fn wrap_binary((Double, Double) -> Double, UFloat, UFloat, step? : Double) -> Result[UFloat, UncertaintyError]
+
+pub fn wrap_func((Array[Double]) -> Double, Array[UFloat], step? : Double) -> Result[UFloat, UncertaintyError]
+
+pub fn wrap_unary((Double) -> Double, UFloat, step? : Double) -> Result[UFloat, UncertaintyError]
+
+pub fn wrap_with_grad((Array[Double]) -> Double, (Array[Double]) -> Array[Double], Array[UFloat]) -> Result[UFloat, UncertaintyError]
+
+pub fn z_score(UFloat, UFloat) -> Result[Double, UncertaintyError]
+
+// Errors
+
+// Types and methods
+#derive(Eq, @debug.Debug, @json.ToJson)
+pub(all) struct DerivTerm {
+  source : SourceVar
+  deriv : Double
+}
+
+#derive(Eq, @debug.Debug, @json.ToJson)
+pub(all) struct ErrorBudget {
+  title : String
+  nominal : Double
+  std_dev : Double
+  variance : Double
+  relative_std_dev : Double?
+  entries : Array[TagBudgetEntry]
+  sum_variance_shares : Double
+}
+
+#derive(Eq, @debug.Debug, @json.ToJson)
+pub(all) struct ErrorComponentEntry {
+  var_id : VarId
+  tag : String?
+  derivative : Double
+  source_std_dev : Double
+  contribution : Double
+  variance_contribution : Double
+  variance_share : Double
+}
+
+#derive(Eq, @debug.Debug, @json.ToJson)
+pub(all) enum FormatStyle {
+  PlusMinus
+  PlusMinusUnicode
+  Short
+  Latex
+}
+
+pub(all) struct LinearFitResult {
+  slope : UFloat
+  intercept : UFloat
+  cov_slope_intercept : Double
+  corr_slope_intercept : Double
+  chi2 : Double
+  dof : Int32
+  reduced_chi2 : Double
+}
+
+pub(all) struct ProblemEvalResult {
+  title : String
+  names : Array[String]
+  values : Array[UFloat]
+  budgets : Array[ErrorBudget]
+  covariance : Array[Array[Double]]
+  correlation : Array[Array[Double]]?
+  audit : UncertaintyAuditCertificate
+}
+
+#derive(Eq, @debug.Debug, @json.ToJson)
+pub(all) struct SourceVar {
+  id : VarId
+  nominal : Double
+  std_dev : Double
+  tag : String?
+}
+
+#derive(Eq, @debug.Debug, @json.ToJson)
+pub(all) struct TagBudgetEntry {
+  label : String
+  contribution : Double
+  variance_contribution : Double
+  variance_share : Double
+  cumulative_share : Double
+  var_count : Int32
+}
+
+pub struct UFloat {
+  // private fields
+}
+pub fn UFloat::add_scalar(Self, Double) -> Self
+pub fn UFloat::derivative_wrt(Self, VarId) -> Double
+pub fn UFloat::derivative_wrt_var(Self, Self) -> Result[Double, UncertaintyError]
+pub fn UFloat::derivatives(Self) -> Map[VarId, Double]
+pub fn UFloat::div_scalar(Self, Double) -> Result[Self, UncertaintyError]
+pub fn UFloat::error_components(Self) -> Array[ErrorComponentEntry]
+pub fn UFloat::mul_scalar(Self, Double) -> Self
+pub fn UFloat::nominal_value(Self) -> Double
+pub fn UFloat::pow(Self, Self) -> Result[Self, UncertaintyError]
+pub fn UFloat::pow_const(Self, Double) -> Result[Self, UncertaintyError]
+pub fn UFloat::rdiv_scalar(Self, Double) -> Result[Self, UncertaintyError]
+pub fn UFloat::rsub_scalar(Self, Double) -> Self
+pub fn UFloat::source_vars(Self) -> Array[SourceVar]
+pub fn UFloat::std_dev(Self) -> Double
+pub fn UFloat::std_score(Self, Double) -> Result[Double, UncertaintyError]
+pub fn UFloat::sub_scalar(Self, Double) -> Self
+pub fn UFloat::tag(Self) -> String?
+pub fn UFloat::tag_error_components(Self) -> Array[TagBudgetEntry]
+pub fn UFloat::var_id(Self) -> VarId?
+pub fn UFloat::variance(Self) -> Double
+pub impl Add for UFloat
+pub impl Div for UFloat
+pub impl Mul for UFloat
+pub impl Neg for UFloat
+pub impl Show for UFloat
+pub impl Sub for UFloat
+pub impl @json.ToJson for UFloat
+
+#derive(Eq, @debug.Debug, @json.ToJson)
+pub(all) struct UFloatDiffEntry {
+  name : String
+  baseline_nominal : Double
+  candidate_nominal : Double
+  nominal_diff : Double
+  baseline_std_dev : Double
+  candidate_std_dev : Double
+  std_dev_diff : Double
+  within_tolerance : Bool
+}
+
+#derive(Eq, @debug.Debug, @json.ToJson)
+pub(all) struct UncertaintyAuditCertificate {
+  certified : Bool
+  output_count : Int32
+  source_count : Int32
+  max_variance_additivity_error : Double
+  max_covariance_asymmetry : Double
+  min_covariance_eigenvalue : Double
+  max_abs_correlation : Double
+  cancellation_sub_max_std : Double
+  cancellation_div_max_std : Double
+  finite_diff_checked : Bool
+  max_finite_diff_grad_error : Double
+  max_finite_diff_std_error : Double
+  violations : Array[String]
+}
+
+#derive(Eq, @debug.Debug, @json.ToJson)
+pub(all) struct UncertaintyDiffReport {
+  within_tolerance : Bool
+  nominal_tolerance : Double
+  std_dev_tolerance : Double
+  max_nominal_diff : Double
+  max_std_dev_diff : Double
+  entries : Array[UFloatDiffEntry]
+}
+
+#derive(Eq, @debug.Debug, @json.ToJson)
+pub(all) enum UncertaintyError {
+  NegativeStdDev(Double)
+  NonFiniteValue(String)
+  DomainError(String, String)
+  DerivativeSingularity(String, Double, String)
+  DimensionMismatch(String)
+  AsymmetricMatrix(Int32, Int32, Double)
+  NotPositiveSemiDefinite(Double)
+  InvalidCorrelationMatrix(String)
+  ZeroStdDev(String)
+  DivisionByZero(String)
+  ParseError(String)
+  EvalError(String)
+  SingularSystem(String)
+}
+pub impl Show for UncertaintyError
+
+#derive(Compare, Eq, Hash, @debug.Debug, @json.ToJson)
+pub(all) struct VarId {
+  id : Int32
+}
+pub impl Show for VarId
+
+// Type aliases
+
+// Traits
