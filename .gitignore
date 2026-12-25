@@ -1,0 +1,6 @@
+_build/
+.mooncakes/
+*.zip
+verification/__pycache__/
+tools/__pycache__/
+ci-evidence/
