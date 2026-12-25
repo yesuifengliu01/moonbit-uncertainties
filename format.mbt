@@ -797,6 +797,7 @@ pub fn format_short(
     (None, None) => format_ufloat(x, Short)
   }
 }
+
 ///|
 /// Format in LaTeX math notation, e.g. `"(1.23 \pm 0.04) \times 10^{-5}"`.
 pub fn format_latex(

@@ -678,7 +678,7 @@ pub fn eval_problem_json(
               Some(sj) =>
                 match json_get_num(sj, "variables[\{idx}].std_dev") {
                   Ok(v) => v
-                  Err(e)
+                  Err(e) => return Err(e)
                 }
               None => 0.0
             }
