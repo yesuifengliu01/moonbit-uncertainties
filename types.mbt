@@ -37,9 +37,9 @@ pub(all) struct DerivTerm {
 /// tracking exact first-order sensitivities to every independent `SourceVar` so correlations
 /// between derived quantities are preserved and exact cancellations (`x - x == 0 ± 0`,
 /// `x / x == 1 ± 0`) hold automatically.
-pub struct UFloat {
-  priv nominal : Double
-  priv terms : Map[VarId, DerivTerm]
+struct UFloat {
+  nominal : Double
+  terms : Map[VarId, DerivTerm]
 }
 
 ///|

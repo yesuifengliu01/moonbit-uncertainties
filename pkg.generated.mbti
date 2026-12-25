@@ -256,9 +256,7 @@ pub(all) struct TagBudgetEntry {
   var_count : Int32
 }
 
-pub struct UFloat {
-  // private fields
-}
+type UFloat
 pub fn UFloat::add_scalar(Self, Double) -> Self
 pub fn UFloat::derivative_wrt(Self, VarId) -> Double
 pub fn UFloat::derivative_wrt_var(Self, Self) -> Result[Double, UncertaintyError]
