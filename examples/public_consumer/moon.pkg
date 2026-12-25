@@ -1,0 +1,6 @@
+import {
+  "yesuifengliu/uncertainties",
+  "moonbitlang/core/math",
+}
+
+pkgtype(kind: "executable")

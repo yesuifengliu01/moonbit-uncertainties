@@ -1,0 +1,12 @@
+supported_targets = "js"
+
+pkgtype(kind: "foreign_library")
+
+import {
+  "yesuifengliu/uncertainties",
+  "moonbitlang/core/json",
+}
+
+options(
+  link: { "js": { "format": "cjs" } },
+)
