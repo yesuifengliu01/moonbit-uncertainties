@@ -1,0 +1,12 @@
+{
+  "title": "Snell Law Glass Prism Refractive Index",
+  "variables": [
+    { "name": "theta1_deg", "value": "45.0 +/- 0.2", "tag": "goniometer_incidence" },
+    { "name": "theta2_deg", "value": "28.1(1)", "tag": "goniometer_refraction" }
+  ],
+  "expressions": [
+    { "name": "n_glass", "expr": "sin(radians(theta1_deg)) / sin(radians(theta2_deg))" },
+    { "name": "brewster_deg", "expr": "degrees(atan(n_glass))" },
+    { "name": "critical_deg", "expr": "degrees(asin(1 / n_glass))" }
+  ]
+}
